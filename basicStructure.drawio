@@ -1,0 +1,112 @@
+<mxfile host="65bd71144e">
+    <diagram id="sD6tcMg--GQ7QSM--d75" name="Page-1">
+        <mxGraphModel dx="1642" dy="822" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="19" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="2" target="3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="PortFolio Website" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;glass=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=4;horizontal=1;labelBorderColor=none;textShadow=1;fontFamily=Comic Sans MS;sketch=1;curveFitting=1;jiggle=2;" parent="1" vertex="1">
+                    <mxGeometry x="309" y="110" width="210" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=1;" parent="1" source="3" target="4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="120" y="325"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="22" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;shadow=1;" parent="1" source="3" target="11" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="340" as="sourcePoint"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="23" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=1;" parent="1" source="3" target="13" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="24" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=1;" parent="1" source="3" target="16" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720" y="325"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="3" value="Interactive&amp;nbsp;&lt;div&gt;HomePage&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fontSize=18;fillColor=#eeeeee;strokeColor=#36393d;gradientColor=#CCFFFF;gradientDirection=radial;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="334" y="280" width="160" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="About Section" style="swimlane;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;rounded=1;glass=0;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="10" y="520" width="220" height="200" as="geometry">
+                        <mxRectangle x="10" y="384" width="120" height="30" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5" value="Little personal info" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="4" vertex="1">
+                    <mxGeometry y="25" width="140" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="Professional Info" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="4" vertex="1">
+                    <mxGeometry y="55" width="130" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="About College, some projects" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="4" vertex="1">
+                    <mxGeometry y="85" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="and a button to lead to skills page" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="4" vertex="1">
+                    <mxGeometry x="5" y="105" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="And an attractive pic and maybe&lt;div&gt;some motivatonal quote&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="4" vertex="1">
+                    <mxGeometry y="135" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="Skill Page" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;rounded=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="240" y="540" width="190" height="155" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="All about my skills and&amp;nbsp;&lt;div&gt;how can i use them, and&amp;nbsp;&lt;/div&gt;&lt;div&gt;provide best experience to&lt;/div&gt;&lt;div&gt;the hiring company.&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=15;" parent="11" vertex="1">
+                    <mxGeometry x="-5" y="45" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="Projects Page" style="swimlane;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;rounded=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="520" width="170" height="166" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="All my projects (if any)&amp;nbsp;&lt;div&gt;will be listed here..&lt;/div&gt;&lt;div&gt;and then it will lead to&amp;nbsp;&lt;/div&gt;&lt;div&gt;Contact Page&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="13" vertex="1">
+                    <mxGeometry y="60" width="170" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="16" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="Contact and Thank you" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;rounded=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="540" width="200" height="192.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="Lastly this Page consists&lt;div&gt;all my contact details&amp;nbsp;&lt;/div&gt;&lt;div&gt;for interested companies&lt;/div&gt;&lt;div&gt;And a beautiful Thank you&lt;/div&gt;&lt;div&gt;for visiting my Portfolio&lt;/div&gt;&lt;div&gt;website&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="16" vertex="1">
+                    <mxGeometry x="5" y="59" width="190" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Best to make&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;a 3d design or&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;small game&lt;/font&gt;&lt;/div&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;textShadow=0;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="150" width="160" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="" style="endArrow=none;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.13;entryY=0.77;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="3" target="30" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="590" y="110" as="sourcePoint"/>
+                        <mxPoint x="640" y="60" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="32" value="Best to link&lt;div&gt;Social Media Accounts&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="655" y="820" width="130" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="Best to add&amp;nbsp;&lt;div&gt;proofs, like certificates&lt;/div&gt;&lt;div&gt;from online courses,&amp;nbsp;&lt;/div&gt;&lt;div&gt;typing tests, GitHub etc..&lt;/div&gt;&lt;div&gt;to justify your skills and&lt;/div&gt;&lt;div&gt;projects.&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#ffe6cc;strokeColor=#d79b00;sketch=1;curveFitting=1;jiggle=2;" parent="1" vertex="1">
+                    <mxGeometry x="334" y="860" width="196" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="" style="endArrow=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="11" target="34" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="420" y="710" as="sourcePoint"/>
+                        <mxPoint x="470" y="660" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="40" value="" style="endArrow=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="34" target="13" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="420" y="710" as="sourcePoint"/>
+                        <mxPoint x="470" y="660" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

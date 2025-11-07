@@ -1,0 +1,261 @@
+body{
+    background-color: rgba(0, 0, 0, 0.90);
+    display: grid;
+
+    grid-template-areas: 
+    "hobbies hometown schooling sport"
+    "hobbies about about approach"
+    "current about about approach"
+    "ideals ideals goals projects";
+
+
+    border: thick double coral;
+    box-shadow: 0px 0px 200px rgba(0, 0, 0, 0.847) inset;
+    border-radius: 10px;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25% 25% 25% 25%;
+    height: 96vh;
+    width: 97.5vw;
+    padding: 3px;
+}
+
+
+h1{
+    font-family: DM Sans;
+}
+
+p{
+    font-family: cursive;
+}
+
+#about-me{
+    grid-area: about;
+    background-image: url(../Assets/bg1.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+    
+}
+
+
+#hobbies{
+    grid-area: hobbies;
+    background-image: url(../Assets/hobbies1.jpg);
+    background-size: 99% 99%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#ideals{
+    grid-area: ideals;
+    background-image: url(../Assets/ideals.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#approach{
+    grid-area: approach;
+    background-image: url(../Assets/approach1.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#fav-sport{
+    grid-area: sport;
+    background-image: url(../Assets/badminton.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#projects{
+    grid-area: projects;
+    background-image: url(../Assets/project.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#schooling{
+    grid-area: schooling;
+    background-image: url(../Assets/schooling2.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+#current{
+    grid-area: current;
+    background-image: url(../Assets/college.jpg);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    font-family: monospace;
+    font-size: 2em;
+}
+
+#hometown{
+    grid-area: hometown;
+    display: flex;
+    align-items: start;
+    background-image: url(../Assets/hometown1.jfif);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+
+#goals{
+    grid-area: goals;
+    background-image: url(../Assets/goals.jfif);
+    background-size: 100% 100%;
+    opacity: 0.1;
+    backdrop-filter: blur(10px);
+}
+
+
+
+.sections{
+    width: 99.5%;
+    height: 99%;
+    /* background-color: rgba(0, 0, 0, 0.351); */
+    border-radius: 10px;
+    /* box-shadow: 0px 0px 20px rgba(0, 0, 0, 0); */
+    color: rgba(0, 0, 0, 0);
+    text-align: center;
+    transition: top 5s ease-in-out;
+    transition: background-color 0.2s ease-in-out, box-shadow 0.4s ease-in-out, color 0.4s ease-in-out, transform 0.4s, opacity 0.4s ease-in-out;
+}
+
+#about-me:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.08);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+
+#schooling:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    background-image: url(../Assets/sacredHeart.jpg);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+
+#goals:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px skyblue;
+    background-image: none;
+    background-color: lightblue;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+#approach:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+#hometown:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+    box-shadow: 0px 0px 20px lightyellow;
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url(../Assets/chandausi.jfif);
+    /* background-color: rgba(255, 255, 255, 0.926); */
+    color: #f1f1f1;
+    p{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        /* backdrop-filter: blur(8px); */
+    }
+}
+#ideals:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px white;
+    background-image: none;
+    background-color: rgba(255, 255, 255, 0.926);
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+#fav-sport:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+#hobbies:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+}
+#current:hover{
+    opacity: 0.9;
+    padding: 5px;
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px lightyellow;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url(../Assets/college.jpg);
+    color: white;
+    p{
+        padding-top: 20px;
+        padding-bottom: 20px;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+        /* backdrop-filter: blur(8px); */
+    }
+    
+}
+#projects:hover{
+    opacity: 0.9;
+    padding: 5px;
+    filter: brightness(1.05);
+    filter: contrast(1.05);
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px lightyellow;
+    color: black;
+}
+
+
+
+
+
+
+
+.sections:hover{
+    background-color: rgba(0, 0, 0, 0.566);
+    backdrop-filter: blur(10px);
+    transform: scale(1.04);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.721);
+    color: white;
+}
