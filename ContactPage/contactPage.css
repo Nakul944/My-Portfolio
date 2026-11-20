@@ -1,0 +1,140 @@
+* {
+  color: black;
+  font-family: "Baumans", system-ui !important;
+}
+
+img {
+  width: 1.9vw;
+  min-width: 16px;
+  margin-right: 10px;
+}
+
+a {
+  color: black !important;
+  text-decoration: none;
+  width: 80%;
+
+  margin: 10px;
+  flex: 2;
+}
+
+body {
+  background-color: rgba(0, 0, 0, 0.85);
+
+  background-image: url(../Assets/contactPage/contact-bg.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100dvw;
+  min-height: 100dvh;
+
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.3),
+    0 0 20px rgba(255, 255, 255, 0.15);
+
+  margin: 0px;
+}
+
+.main {
+  /* width: 30%; */
+  min-width: 40dvw;
+  min-height: 50dvh;
+
+  background-color: rgba(0, 0, 0, 0.5);
+
+  border-radius: 2vw;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  box-shadow: 0px 0px 20px 0px black;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10px;
+  backdrop-filter: blur(10px);
+
+  animation: fadeInOpenUp 1s ease-out forwards;
+}
+
+@keyframes fadeInOpenUp {
+  0% {
+    opacity: 0;
+    transform: scale(1, 0);
+    /* width: 0%;
+    height: 0%; */
+  }
+  /* 99%{
+    color: transparent;
+  } */
+  100% {
+    opacity: 1;
+    transform: scale(1, 1);
+    /* width: 90%;
+    height: 90%; */
+  }
+}
+
+.heading {
+  width: 100%;
+  flex: 2;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading > h1 {
+  color: white;
+  font-size: 3.5vw;
+  letter-spacing: 0.65vw;
+}
+
+.links {
+  width: 80%;
+  flex: 8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.paths {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.603);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 5px;
+
+  border-radius: 2vw;
+  backdrop-filter: blur(10px);
+
+  transition:
+    scale 0.2s ease-in-out,
+    background-color 0.2s ease-in-out;
+}
+
+.paths:hover {
+  scale: 1.08;
+  background-color: white;
+}
+
+@media (max-width: 1000px) {
+  body {
+    background-size: contain;
+  }
+
+  .main {
+    min-width: 60dvw;
+  }
+}

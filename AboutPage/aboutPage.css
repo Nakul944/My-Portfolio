@@ -1,261 +1,357 @@
-body{
-    background-color: rgba(0, 0, 0, 0.90);
-    display: grid;
+* {
+  box-sizing: border-box;
+}
 
-    grid-template-areas: 
-    "hobbies hometown schooling sport"
+body {
+  background-color: rgba(0, 0, 0, 1);
+
+  display: grid;
+
+  grid-template-areas:
+    "hobbies hometown schooling resume"
     "hobbies about about approach"
     "current about about approach"
     "ideals ideals goals projects";
 
+  border: thick double coral;
+  box-shadow: 0px 0px 200px rgba(0, 0, 0, 0.847) inset;
+  border-radius: 10px;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 25% 25% 25% 25%;
 
-    border: thick double coral;
-    box-shadow: 0px 0px 200px rgba(0, 0, 0, 0.847) inset;
-    border-radius: 10px;
-    grid-template-columns: 25% 25% 25% 25%;
-    grid-template-rows: 25% 25% 25% 25%;
-    height: 96vh;
-    width: 97.5vw;
-    padding: 3px;
+  min-height: 99dvh;
+  width: 99dvw;
+  margin: 0px;
+  /* padding: 3px; */
+
+  align-items: center;
+  justify-items: center;
 }
 
-
-h1{
-    font-family: DM Sans;
+body .directions {
+  opacity: 1;
 }
 
-p{
-    font-family: cursive;
+body:hover .directions {
+  opacity: 0;
 }
 
-#about-me{
-    grid-area: about;
-    background-image: url(../Assets/bg1.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
-    
+h1 {
+  margin: 0px;
+  font-size: clamp(24px, 2.5vw, 48px);
+  font-family: DM Sans;
 }
 
+p {
+  margin: 0px;
 
-#hobbies{
-    grid-area: hobbies;
-    background-image: url(../Assets/hobbies1.jpg);
-    background-size: 99% 99%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+  font-size: clamp(12px, 1.5vw, 24px);
+  font-family: cursive;
 }
 
-#ideals{
-    grid-area: ideals;
-    background-image: url(../Assets/ideals.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+span {
+  font-family: cursive;
+  padding: 5px;
+  background-color: rgba(0, 0, 0, 0.537);
+  border-radius: 10px;
+  color: white;
+}
+a {
+  text-decoration: none;
+  scale: 1;
+  width: fit-content;
+  transition: scale 0.15s ease-in-out;
+  margin: 10px;
 }
 
-#approach{
-    grid-area: approach;
-    background-image: url(../Assets/approach1.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+a:hover {
+  scale: 1.2;
 }
 
-#fav-sport{
-    grid-area: sport;
-    background-image: url(../Assets/badminton.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+.about-me-doodle {
+  margin: 5px;
+  font-family: monospace;
 }
 
-#projects{
-    grid-area: projects;
-    background-image: url(../Assets/project.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+.introduction {
+  padding: 5px;
+  margin: 0px;
+  /* margin-left: 15vw; */
+  font-size: max(0.9vw, 10px);
 }
 
-#schooling{
-    grid-area: schooling;
-    background-image: url(../Assets/schooling2.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+.directions {
+  position: absolute;
+  font-family: monospace;
+  font-size: 6vw;
+  font-weight: 100;
+  text-shadow: 1px 1px 5px white;
+  animation: directionsAnimations 2s ease-in-out alternate;
+  animation-iteration-count: infinite;
+  color: white;
 }
 
-#current{
-    grid-area: current;
-    background-image: url(../Assets/college.jpg);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
-    display: flex;
-    align-items: center;
-    font-family: monospace;
-    font-size: 2em;
+@keyframes directionsAnimations {
+  0% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.1;
+  }
+  100% {
+    scale: 1;
+  }
 }
 
-#hometown{
-    grid-area: hometown;
-    display: flex;
-    align-items: start;
-    background-image: url(../Assets/hometown1.jfif);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+#about-me {
+  grid-area: about;
+  background-image: url(../Assets/about-me-bg2.png);
 }
 
+#hobbies {
+  grid-area: hobbies;
+  background-image: url(../Assets/hobbies1.jpg);
 
-#goals{
-    grid-area: goals;
-    background-image: url(../Assets/goals.jfif);
-    background-size: 100% 100%;
-    opacity: 0.1;
-    backdrop-filter: blur(10px);
+  text-align: left;
+  font-size: max(1.3vw, 15px);
+}
+.hobby-head-img {
+  width: clamp(24px, 2.8vw, 48px);
+  height: auto;
+}
+.hobby-img {
+  width: clamp(16px, 1.8vw, 24px);
+}
+li {
+  font-size: clamp(16px, 1.8vw, 24px);
 }
 
-
-
-.sections{
-    width: 99.5%;
-    height: 99%;
-    /* background-color: rgba(0, 0, 0, 0.351); */
-    border-radius: 10px;
-    /* box-shadow: 0px 0px 20px rgba(0, 0, 0, 0); */
-    color: rgba(0, 0, 0, 0);
-    text-align: center;
-    transition: top 5s ease-in-out;
-    transition: background-color 0.2s ease-in-out, box-shadow 0.4s ease-in-out, color 0.4s ease-in-out, transform 0.4s, opacity 0.4s ease-in-out;
+#ideals {
+  grid-area: ideals;
+  background-image: url(../Assets/ideals.jpg);
 }
 
-#about-me:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.08);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+#approach {
+  grid-area: approach;
+  background-image: url(../Assets/approach1.jpg);
+}
+.approach-head {
+  color: white;
+  margin: 0px;
+  font-size: clamp(24px, 2vw, 36px);
+  font-family: DM Sans;
+}
+.approach-body {
+  color: white;
+  margin: 0px;
+
+  font-size: clamp(12px, 1.2vw, 18px);
+  font-family: cursive;
 }
 
-#schooling:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    background-image: url(../Assets/sacredHeart.jpg);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+#fav-sport {
+  grid-area: resume;
+  background-image: url(../Assets/badminton.jpg);
 }
 
-#goals:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px skyblue;
-    background-image: none;
-    background-color: lightblue;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+#projects {
+  grid-area: projects;
+  background-image: url(../Assets/project.jpg);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
-#approach:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+
+#schooling {
+  grid-area: schooling;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: url(../Assets/schooling2.jpg);
 }
-#hometown:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    filter: brightness(1.05);
-    filter: contrast(1.05);
-    box-shadow: 0px 0px 20px lightyellow;
-    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+
+#current {
+  grid-area: current;
+  background-image: url(../Assets/college.jpg);
+}
+
+#hometown {
+  grid-area: hometown;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  background-image: url(../Assets/hometown1.jfif);
+}
+
+#goals {
+  grid-area: goals;
+  background-image: url(../Assets/goals.jfif);
+}
+
+.sections {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-size: 100% 100%;
+  backdrop-filter: blur(10px);
+
+  border-radius: 10px;
+  opacity: 0.04;
+  color: rgba(0, 0, 0, 0);
+  text-align: center;
+
+  transition:
+    box-shadow 0.4s ease-in-out,
+    scale 0.4s ease-in-out,
+    opacity 0.4s ease-in-out;
+}
+
+/* ----------------- */
+/*   Hover Effect   */
+/* --------------- */
+
+#about-me:hover {
+  scale: 1.08;
+  box-shadow: 0px 0px 20px lightyellow;
+  color: black;
+}
+
+#schooling:hover {
+  background-image: url(../Assets/sacredHeart.jpg);
+  box-shadow: 0px 0px 20px lightskyblue;
+  color: black;
+}
+
+#goals:hover {
+  box-shadow: 0px 0px 20px skyblue;
+  background-image: none;
+  background-color: lightblue;
+  color: black;
+}
+
+#approach:hover {
+  background-image: none;
+
+  background-color: rgba(0, 0, 0, 0.441);
+  box-shadow: 0px 0px 20px white;
+  color: black;
+}
+
+#hometown:hover {
+  box-shadow: 0px 0px 20px lightyellow;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.362), rgba(0, 0, 0, 0.362)),
     url(../Assets/chandausi.jfif);
-    /* background-color: rgba(255, 255, 255, 0.926); */
-    color: #f1f1f1;
-    p{
-        padding-top: 5px;
-        padding-bottom: 5px;
-        /* backdrop-filter: blur(8px); */
-    }
+  color: #f1f1f1;
 }
-#ideals:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px white;
-    background-image: none;
-    background-color: rgba(255, 255, 255, 0.926);
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+
+#ideals:hover {
+  box-shadow: 0px 0px 20px white;
+  background-image: none;
+  background-color: rgba(255, 255, 255, 0.926);
+  color: black;
 }
-#fav-sport:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+
+#fav-sport:hover {
+  box-shadow: 0px 0px 20px black;
+  color: black;
 }
-#hobbies:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
+
+#hobbies:hover {
+  background-image: none;
+  background-color: rgba(255, 255, 255, 0.926);
+
+  box-shadow: 0px 0px 20px black;
+  color: black;
 }
-#current:hover{
-    opacity: 0.9;
-    padding: 5px;
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px lightyellow;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
-    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+
+#current:hover {
+  box-shadow: 0px 0px 20px whitesmoke;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
     url(../Assets/college.jpg);
-    color: white;
-    p{
-        padding-top: 20px;
-        padding-bottom: 20px;
-        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
-        /* backdrop-filter: blur(8px); */
-    }
-    
-}
-#projects:hover{
-    opacity: 0.9;
-    padding: 5px;
-    filter: brightness(1.05);
-    filter: contrast(1.05);
-    transform: scale(1.06);
-    box-shadow: 0px 0px 20px lightyellow;
-    color: black;
+  color: white;
 }
 
+#current:hover p {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
 
+#projects:hover {
+  box-shadow: 0px 0px 20px rgb(119, 187, 230);
+  color: black;
+}
 
+.sections:hover {
+  opacity: 0.9;
 
+  background-color: rgba(0, 0, 0, 0.566);
+  backdrop-filter: blur(10px);
 
+  filter: brightness(1.05) contrast(1.05);
 
+  scale: 1.06;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.721);
+  color: white;
+}
 
-.sections:hover{
-    background-color: rgba(0, 0, 0, 0.566);
-    backdrop-filter: blur(10px);
-    transform: scale(1.04);
-    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.721);
-    color: white;
+#next {
+  scale: 1;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  transition: scale 0.15s ease-in-out;
+}
+
+#next:hover {
+  scale: 0.8;
+}
+
+.goals_heading {
+  margin: 0px;
+}
+
+.goals_body {
+  margin: 0px;
+  font-size: clamp(10px, 1vw, 18px);
+}
+
+@media (max-width: 1000px) {
+  body {
+    grid-template-areas:
+      "about about current"
+      "about about schooling"
+      "hobbies resume hometown"
+      "hobbies goals approach"
+      "ideals ideals projects";
+
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: 20% 20% 20% 20% 20%;
+  }
+}
+
+@media (max-width: 750px) {
+  body {
+    grid-template-areas:
+      "about about"
+      "about about"
+      "current schooling"
+      "hometown hobbies"
+      "goals hobbies"
+      "ideals ideals"
+      "approach resume"
+      "projects projects";
+
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5%;
+  }
+
+  .sections {
+    min-height: 20dvh;
+  }
 }

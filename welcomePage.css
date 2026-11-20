@@ -1,96 +1,222 @@
-*{
-    color: white;
+a {
+  color: white;
+  font-family: "DM Sans", sans-serif;
 }
 
-body{
-    height: 100dvh;
-    margin: 0px;  
+body {
+  color: white;
+  font-family: "DM Sans", sans-serif;
+
+  min-height: 100dvh;
+  max-width: 100dvw;
+  margin: 0px;
+
+  background-image: url(pf-bg10.png);
+  background-size: contain;
+  background-position: center;
+  background-color: black;
+  background-repeat: no-repeat;
 }
 
-.main{
-    background-image: url(db1.jpg);
-    background-size: cover;
+nav {
+  flex: 0.5;
 }
 
-.header{
-    text-decoration: none;
-    font-family:monospace;
-    color: white;
-    font-size: 35px;
+a {
+  text-decoration: none !important;
+  font-size: max(2dvw, 20px);
 }
 
-#heading{
-    padding: 1px 15px 1px 15px;
-    transition: font-size 0.14s ease-out;
+.main-container {
+  min-height: 100dvh;
+
+  display: flex;
+  flex-direction: column;
 }
 
-#heading:hover{
-    font-size: 40px;
-    /* margin-top: 10px; */
-    border-radius: 10px;
-    box-shadow: 0px 6px 8px black, 0px 0px 12px black ;
+/* Header part  */
+.menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  margin: 2dvw;
 }
 
-#heading:active{
-    font-size: 32px;
+.navBtns {
+  display: flex;
+  flex-direction: row;
 }
 
-.bio{
-    text-align: justify;
-    padding-left: 20px;
+.heading {
+  padding: 0 1.7dvw 0 1.7dvw;
+  /* margin-right: 30px; */
+  display: inline-block;
+  border-radius: 10px;
+  outline: none;
+  transition: scale 0.14s ease-out;
 }
 
-.name{
-    color: white;
-    font-family: system-ui, -apple-system;
-    font-size: 55px;
-    margin-bottom: 0px;
-    margin-left: 2px;
-    transition: font-size 0.15s ease-out;
-}
-.name:hover{
-    font-size: 80px;
-    text-shadow: 0px 0px 10px red, 0px 0px 15px white, 0px 0px 5px coral, 0px 0px 3px blue;
-    cursor: zoom-in;
+.heading:hover {
+  scale: 1.2;
+  box-shadow: 0 8px 10px -10px white;
 }
 
-#name{
+.heading:active {
+  scale: 0.95;
+}
+
+/* ------------------ */
+/* mid-section part  */
+/* ---------------- */
+
+.mid-section {
+  flex: 9;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.mid-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.bio {
+  width: 100%;
+  text-align: justify;
+  padding-left: 20px;
+}
+
+.bio-container {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+
+  margin-bottom: 0px;
+  flex-wrap: wrap;
+}
+
+.name {
+  width: 20%;
+
+  color: white;
+
+  font-family:
+    system-ui,
+    -apple-system;
+  font-size: max(4vw, 32px);
+
+  transition: scale 0.15s ease-out;
+}
+.name:hover {
+  scale: 1.4;
+  text-shadow:
+    0px 0px 10px red,
+    0px 0px 15px white,
+    0px 0px 5px coral,
+    0px 0px 3px blue;
+  cursor: zoom-in;
+}
+
+.name-container {
+  margin: 0px;
+
+  display: flex;
+  align-items: flex-end;
+
+  margin-bottom: 0px;
+
+  width: 250px;
+}
+
+.name-container2 {
+  margin: 0px;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 0px;
+  /* height: 90px; */
+  width: 350px;
+}
+
+.next-btn {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#nav {
+  width: max(4vw, 32px);
+  transition: scale 0.15s ease-out;
+}
+
+#nav:hover {
+  scale: 1.5;
+  background: transparent;
+  border-radius: 50%;
+  box-shadow: 0px 0px 20px white;
+}
+#nav:active {
+  width: 50px;
+}
+
+.academic {
+  font-size: max(2.5vw, 24px);
+  color: white;
+  font-family: monospace;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+
+.abt {
+  font-size: max(1.5vw, 16px);
+  color: white;
+  font-family: monospace;
+  margin-top: 5px;
+}
+
+/* footer  */
+
+footer {
+  width: 100%;
+  flex: 0.5;
+
+  display: flex;
+  align-items: center;
+}
+
+.social-links-container {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.links {
+  margin-right: 20px;
+}
+
+.fa-brands {
+  font-size: max(2.5vw, 24px);
+  transition: scale 0.14s ease-in-out;
+}
+
+.fa-brands:hover {
+  scale: 1.4;
+}
+
+@media (max-width: 726px) {
+  .mid-container {
     display: flex;
-    align-items: flex-end;
-    margin-bottom: 0px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
 }
-
-#nav{
-    transition: width 0.15s ease-out;
-}
-
-#nav:hover{
-    width: 64px;
-    background: transparent;
-    border-radius: 50%;
-    box-shadow: 0px 0px 20px white;
-}
-#nav:active{
-    width: 50px;
-}
-
-#academic{
-    font-size: 30px;
-    color: white;
-    font-family: monospace;
-    margin-top: 5px;
-    margin-left: 5px;
-    margin-bottom: 0px;
-}
-
-#abt{
-    font-size: 20px;
-    color: white;
-     margin-left: 5px;
-    font-family: monospace;
-    margin-top: 5px;
-}
-
-
-
-

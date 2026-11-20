@@ -1,0 +1,311 @@
+/* add project title and tech stack in description section by converting it in flex and 3 rows */
+
+* {
+  margin: 0px;
+  color: white;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Baumans", system-ui !important;
+}
+
+p {
+  font-family: monospace !important;
+  font-size: 20px;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  /* padding: 30px 0; */
+
+  background: url(../Assets/workPage/work1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-family: DM sans;
+}
+
+.main {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.281),
+    rgba(0, 0, 0, 0.823)
+  );
+
+  width: 80%;
+  min-height: 94vh;
+  height: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin: 20px;
+  backdrop-filter: blur(25px);
+  border-radius: 40px;
+  box-shadow: 0px 0px 10px rgb(0, 0, 0);
+
+  position: relative;
+}
+
+/* workpage-intro */
+#heading {
+  width: 100%;
+  height: 20%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* water effect */
+.main > #heading > h1 {
+  font-family: sans-serif;
+  margin: 0px;
+  font-size: 11vw;
+  position: absolute;
+  transform: translate(0%, 30%);
+  bottom: 10px;
+}
+
+#heading > h1:nth-child(1) {
+  color: transparent;
+  -webkit-text-stroke: 0.085vw skyblue;
+}
+
+#heading > h1:nth-child(2) {
+  color: rgb(135, 207, 235);
+  animation: animate 3s ease-in-out infinite;
+}
+
+@keyframes animate {
+  0%,
+  100% {
+    clip-path: polygon(
+      0% 55%,
+      15% 50%,
+      36% 58%,
+      55% 66%,
+      72% 68%,
+      87% 65%,
+      100% 59%,
+      100% 100%,
+      0 100%
+    );
+  }
+  50% {
+    clip-path: polygon(
+      0 63%,
+      14% 70%,
+      32% 73%,
+      53% 71%,
+      69% 63%,
+      85% 53%,
+      100% 51%,
+      100% 100%,
+      0 100%
+    );
+  }
+}
+
+#button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 80%;
+}
+
+.init-buttons {
+  width: 30%;
+  height: 6vw;
+  margin: 3vw;
+  border-radius: 1.5vw;
+  font-size: 2vw;
+  border: none;
+  background-color: rgba(144, 238, 144, 0.682);
+  color: black;
+  transition:
+    scale 0.2s ease-in-out,
+    background-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.init-buttons:hover {
+  scale: 1.1;
+  background-color: lightgreen;
+  box-shadow: 5px 10px 10px 0px rgba(0, 0, 0, 0.638);
+}
+
+/* .................... */
+
+/* Workpage - Projects */
+
+#pr-img {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+}
+
+#img-wrapper {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+#img-wrapper img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+#prev-btn,
+#next-btn {
+  color: black;
+  padding: 10px;
+  width: clamp(40px, 4vw, 70px);
+  height: clamp(40px, 4vw, 70px);
+  border: none;
+  border-radius: 50%;
+  font-size: larger;
+  font-family: sans-serif;
+  background-color: rgba(144, 238, 144, 0.385);
+  transition:
+    background-color 0.2s ease-in-out,
+    scale 0.2s ease-in-out;
+}
+
+#prev-btn:hover,
+#next-btn:hover {
+  background-color: rgb(144, 238, 144);
+  scale: 1.2;
+}
+
+#prev-container,
+#next-container {
+  width: 15vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.418);
+  padding: 20px;
+  margin: 15px;
+  border: none;
+  border-radius: 40px;
+  /* backdrop-filter: blur(10px); */
+  transition:
+    background-color 0.2s ease-in-out,
+    scale 0.2s ease-in-out;
+}
+
+#prev-container:hover,
+#next-container:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  scale: 1.1;
+}
+#prev-container > h1,
+#next-container > h1 {
+  margin: 15px;
+  font-size: 3vw;
+  color: rgba(255, 127, 80, 0.937);
+  letter-spacing: 5px;
+}
+
+#prj-description {
+  width: 80%;
+  margin: 15px;
+  border: solid 5px rgba(255, 127, 80, 0.573);
+  padding: 20px;
+  border-radius: 20px;
+  font-weight: 100;
+}
+#prj-description > p {
+  font-family: monospace;
+
+  text-align: left;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+
+#links {
+  width: 80%;
+  border: solid 5px rgba(173, 216, 230, 0.536);
+  margin: 0px 10px 20px 10px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#links h2 {
+  font-family: "Baumans", system-ui;
+}
+
+.contact-page-path {
+  text-align: center;
+
+  font-family: monospace;
+  font-size: clamp(16px, 1.5vw, 32px);
+  color: black;
+
+  padding: max(1.5vw, 10px);
+}
+
+.contact-page-link {
+  background-color: rgba(144, 238, 144, 0.507);
+  border-radius: 10px;
+
+  width: 60%;
+  transition:
+    scale 0.14s ease-in-out,
+    background-color 0.14s ease-in-out;
+}
+
+.contact-page-link:hover {
+  scale: 1.04;
+  border-radius: 10px;
+  background-color: rgba(144, 238, 144, 0.8);
+}
+
+.contact-page-link:hover .contact-page-path {
+  color: black;
+}
+
+@media (max-width: 800px) {
+  #pr-img {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #img-wrapper {
+    width: 90%;
+  }
+
+  #prev-container,
+  #next-container {
+    flex-direction: row;
+    width: 80%;
+  }
+}
