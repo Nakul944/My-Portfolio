@@ -4,6 +4,11 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Delius&display=swap");
 
+h1 {
+  font-size: clamp(16px, 3.5vw, 50px);
+  /* font-size: max(5vw, 32px); */
+}
+
 body {
   min-height: 100dvh;
   background-color: #efece3;
@@ -82,23 +87,30 @@ body {
 }
 
 .leftUp > div > h1 {
+  flex: 2.5;
   font-family: system-ui;
   padding-left: 20px;
   margin: 0px;
-  font-size: max(5vw, 35px);
 }
 
 .leftUp > p {
   margin: 0px;
   padding-left: 20px;
-  font-size: max(1.3vw, 12px);
+  font-size: max(1.3vw, 9px);
   font-family: "DM Sans";
 }
 
+.my_image_container {
+  display: flex;
+  height: 100%;
+  flex: 0.5;
+  justify-content: center;
+  align-items: center;
+}
+
 #my-img {
-  width: max(7vw, 47px);
-  height: max(7vw, 47px);
-  margin-right: 40px;
+  width: clamp(32px, 5.5vw, 64px);
+  height: clamp(32px, 5.5vw, 64px);
   border-radius: 50%;
   box-shadow: 0px 4px 10px black;
   border: 2px solid #444;
@@ -118,7 +130,6 @@ body {
 
 .leftBelow > h1 {
   text-align: center;
-  font-size: max(4.5vw, 35px);
   font-family: system-ui;
   margin: 0px;
   margin-bottom: 20px;
@@ -131,7 +142,7 @@ body {
 .testimony {
   font-family: monospace;
   text-align: center;
-  font-size: max(1.5vw, 12px);
+  font-size: max(1.5vw, 9px);
   margin: 0px;
 }
 
@@ -141,7 +152,7 @@ body {
   margin-top: 10px;
   margin-right: 11%;
   font-family: monospace;
-  font-size: max(1.5vw, 12px);
+  font-size: max(1.5vw, 9px);
 }
 
 .next-container {
@@ -150,6 +161,25 @@ body {
   height: 60px;
   width: 100%;
   align-items: center;
+}
+
+.next {
+  width: max(2.6vw, 24px);
+  transition: scale 0.21s ease-out;
+}
+.next:hover {
+  scale: 1.5;
+  border-radius: 50%;
+  box-shadow: 0px 0px 10px white;
+}
+
+.next:active {
+  scale: 1;
+}
+
+#next-button {
+  background: transparent;
+  border: none;
 }
 
 .leftUp,
@@ -181,10 +211,10 @@ body {
 
 .r-head {
   font-family: system-ui;
-  padding-left: 20px;
-  margin-bottom: 0px;
+  padding-left: 2vw;
+  margin-bottom: 2vw;
   margin-top: 0px;
-  font-size: clamp(22px, 3.5vw, 50px);
+  font-size: clamp(16px, 3.5vw, 50px);
 }
 
 .hori-line {
@@ -212,8 +242,7 @@ body {
 }
 
 .nav-menu {
-  /* flex: 2.5; */
-
+  flex: 2.5;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -234,7 +263,7 @@ a:has(> .home) {
 }
 
 .t-col2 > p {
-  font-size: max(1.3vw, 12px);
+  font-size: max(1.3vw, 9px);
   overflow-wrap: break-word;
   margin: 0px;
   padding-left: 10px;
@@ -242,10 +271,10 @@ a:has(> .home) {
 }
 
 .home {
-  font-size: max(1.5vw, 12px);
+  font-size: max(1.5vw, 10px);
   width: 95%;
   padding: 5px;
-  margin-left: 10px;
+  /* margin-left: 10px; */
   font-family:
     system-ui,
     -apple-system;
@@ -263,16 +292,6 @@ a:has(> .home) {
   color: white;
   border-radius: 10px;
   box-shadow: 10px 10px 20px black;
-}
-
-.next {
-  width: max(2.6vw, 24px);
-  transition: width 0.21s ease-out;
-}
-.next:hover {
-  width: max(3vw, 28px);
-  border-radius: 50%;
-  box-shadow: 0px 0px 10px white;
 }
 
 @media (max-width: 1000px) {
