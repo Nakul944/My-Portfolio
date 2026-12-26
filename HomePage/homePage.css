@@ -339,3 +339,31 @@ a:has(> .home) {
     width: 100%;
   }
 }
+
+/* Clip the sliding text neatly inside the testimonial box */
+.testimonial-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Smooth transition for sliding and fading */
+.testimonial-text-wrapper {
+  transition:
+    transform 0.35s ease-in-out,
+    opacity 0.35s ease-in-out;
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* State when current text slides OUT to the left */
+.slide-out-left {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+/* Starting position off-screen to the RIGHT for the new text */
+.slide-in-right {
+  transform: translateX(100%);
+  opacity: 0;
+  transition: none; /* Snap to the right instantly without animating */
+}

@@ -2,6 +2,17 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+}
+
+span {
+  opacity: 0;
+}
+
 body {
   background-color: rgba(0, 0, 0, 1);
 
@@ -16,16 +27,17 @@ body {
   border: thick double coral;
   box-shadow: 0px 0px 200px rgba(0, 0, 0, 0.847) inset;
   border-radius: 10px;
-  grid-template-columns: 25% 25% 25% 25%;
-  grid-template-rows: 25% 25% 25% 25%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
 
   min-height: 99dvh;
-  width: 99dvw;
+  width: 100%;
+  max-width: 100%;
   margin: 0px;
-  /* padding: 3px; */
 
   align-items: center;
   justify-items: center;
+  position: relative;
 }
 
 body .directions {
@@ -44,7 +56,6 @@ h1 {
 
 p {
   margin: 0px;
-
   font-size: clamp(12px, 1.5vw, 24px);
   font-family: cursive;
 }
@@ -56,6 +67,7 @@ span {
   border-radius: 10px;
   color: white;
 }
+
 a {
   text-decoration: none;
   scale: 1;
@@ -82,6 +94,9 @@ a:hover {
 
 .directions {
   position: absolute;
+  inset-inline: 0;
+  text-align: center;
+  pointer-events: none;
   font-family: monospace;
   font-size: 6vw;
   font-weight: 100;
@@ -115,13 +130,16 @@ a:hover {
   text-align: left;
   font-size: max(1.3vw, 15px);
 }
+
 .hobby-head-img {
   width: clamp(24px, 2.8vw, 48px);
   height: auto;
 }
+
 .hobby-img {
   width: clamp(16px, 1.8vw, 24px);
 }
+
 li {
   font-size: clamp(16px, 1.8vw, 24px);
 }
@@ -135,16 +153,17 @@ li {
   grid-area: approach;
   background-image: url(../Assets/approach1.jpg);
 }
+
 .approach-head {
-  color: white;
+  color: rgb(255 255 255 / 0);
   margin: 0px;
   font-size: clamp(24px, 2vw, 36px);
   font-family: DM Sans;
 }
-.approach-body {
-  color: white;
-  margin: 0px;
 
+.approach-body {
+  color: rgb(255 255 255 / 0);
+  margin: 0px;
   font-size: clamp(12px, 1.2vw, 18px);
   font-family: cursive;
 }
@@ -190,6 +209,7 @@ li {
 
 .sections {
   width: 100%;
+  min-width: 0;
   height: 100%;
 
   display: flex;
@@ -236,10 +256,15 @@ li {
 
 #approach:hover {
   background-image: none;
-
   background-color: rgba(0, 0, 0, 0.441);
   box-shadow: 0px 0px 20px white;
-  color: black;
+}
+
+#approach:hover .approach-head {
+  color: white;
+}
+#approach:hover .approach-body {
+  color: white;
 }
 
 #hometown:hover {
@@ -265,14 +290,12 @@ li {
 #hobbies:hover {
   background-image: none;
   background-color: rgba(255, 255, 255, 0.926);
-
   box-shadow: 0px 0px 20px black;
   color: black;
 }
 
 #current:hover {
   box-shadow: 0px 0px 20px whitesmoke;
-
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
     url(../Assets/college.jpg);
@@ -290,15 +313,15 @@ li {
 
 .sections:hover {
   opacity: 0.9;
-
   background-color: rgba(0, 0, 0, 0.566);
   backdrop-filter: blur(10px);
-
   filter: brightness(1.05) contrast(1.05);
-
   scale: 1.06;
   box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.721);
-  color: white;
+}
+
+.sections:hover span {
+  opacity: 1;
 }
 
 #next {
@@ -330,28 +353,74 @@ li {
       "hobbies goals approach"
       "ideals ideals projects";
 
-    grid-template-columns: 33% 33% 33%;
-    grid-template-rows: 20% 20% 20% 20% 20%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: minmax(18dvh, auto);
   }
 }
 
 @media (max-width: 750px) {
   body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100dvh;
     grid-template-areas:
       "about about"
       "about about"
       "current schooling"
-      "hometown hobbies"
-      "goals hobbies"
+      "hometown resume"
+      "hobbies approach"
+      "hobbies approach"
       "ideals ideals"
-      "approach resume"
-      "projects projects";
+      "goals projects";
 
-    grid-template-columns: 50% 50%;
-    grid-template-rows: 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: minmax(20dvh, auto);
   }
 
   .sections {
+    opacity: 0.1;
     min-height: 20dvh;
+    color: rgb(255 255 255 / 0);
+  }
+}
+
+@media (max-width: 300px) {
+  body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "about"
+      "current"
+      "schooling"
+      "hometown"
+      "resume"
+      "hobbies"
+      "approach"
+      "ideals"
+      "goals"
+      "projects";
+    grid-auto-rows: minmax(22dvh, auto);
+    border-width: 3px;
+  }
+
+  .sections {
+    min-height: 22dvh;
+    padding: 8px;
+  }
+
+  .sections:hover,
+  #about-me:hover {
+    scale: 1.02;
+  }
+}
+
+@media (max-width: 750px) {
+  .directions {
+    top: 12dvh;
+    bottom: auto;
+    transform: none;
+    font-size: clamp(24px, 7vw, 44px);
+    padding-inline: 12px;
   }
 }
