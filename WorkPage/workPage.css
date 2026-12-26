@@ -1,8 +1,11 @@
-/* add project title and tech stack in description section by converting it in flex and 3 rows */
+/* =================================
+   GLOBAL STYLING
+================================= */
 
 * {
-  margin: 0px;
+  margin: 0;
   color: white;
+  box-sizing: border-box;
 }
 
 h1,
@@ -11,12 +14,16 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Baumans", system-ui !important;
+  font-family: "Baumans", system-ui;
+}
+
+h2 {
+  font-size: clamp(1.25rem, 2.2vw, 2rem);
 }
 
 p {
-  font-family: monospace !important;
-  font-size: 20px;
+  font-family: monospace;
+  font-size: clamp(0.85rem, 1.4vw, 1.25rem);
 }
 
 body {
@@ -28,9 +35,7 @@ body {
   justify-content: center;
   align-items: flex-start;
 
-  /* padding: 30px 0; */
-
-  background: url(../Assets/workPage/work1.jpg);
+  background: url("../Assets/workPage/work1.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -39,8 +44,12 @@ body {
 a {
   text-decoration: none;
   color: black;
-  font-family: DM sans;
+  font-family: "DM Sans", sans-serif;
 }
+
+/* =================================
+   MAIN CONTAINER
+================================= */
 
 .main {
   background: radial-gradient(
@@ -59,36 +68,52 @@ a {
   align-items: center;
 
   margin: 20px;
+  padding: 20px 0;
+
   backdrop-filter: blur(25px);
   border-radius: 40px;
-  box-shadow: 0px 0px 10px rgb(0, 0, 0);
+  box-shadow: 0 0 10px rgb(0, 0, 0);
 
   position: relative;
 }
 
-/* workpage-intro */
+/* =================================
+   WORK PAGE INTRO
+================================= */
+
 #heading {
   width: 100%;
-  height: 20%;
+  min-height: clamp(100px, 20vw, 250px);
+
   position: relative;
+
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-/* water effect */
+/* Water effect heading */
+
 .main > #heading > h1 {
   font-family: sans-serif;
-  margin: 0px;
-  font-size: 11vw;
+
+  font-size: clamp(2rem, 10.5vw, 10rem);
+
+  white-space: nowrap;
+
   position: absolute;
-  transform: translate(0%, 30%);
-  bottom: 10px;
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -20%);
+
+  margin: 0;
+  line-height: 1;
 }
 
 #heading > h1:nth-child(1) {
   color: transparent;
-  -webkit-text-stroke: 0.085vw skyblue;
+  -webkit-text-stroke: 1px skyblue;
 }
 
 #heading > h1:nth-child(2) {
@@ -111,6 +136,7 @@ a {
       0 100%
     );
   }
+
   50% {
     clip-path: polygon(
       0 63%,
@@ -126,28 +152,36 @@ a {
   }
 }
 
+/* Intro buttons */
+
 #button-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+
   width: 100%;
   height: 80%;
 }
 
 .init-buttons {
   width: 30%;
-  height: 6vw;
+  height: clamp(45px, 6vw, 85px);
+
   margin: 3vw;
   border-radius: 1.5vw;
-  font-size: 2vw;
+
+  font-size: clamp(1rem, 2vw, 2rem);
+
   border: none;
   background-color: rgba(144, 238, 144, 0.682);
   color: black;
+
   transition:
     scale 0.2s ease-in-out,
     background-color 0.2s ease-in-out,
     box-shadow 0.2s ease-in-out;
+
   display: flex;
   align-items: center;
   justify-content: center;
@@ -156,43 +190,91 @@ a {
 .init-buttons:hover {
   scale: 1.1;
   background-color: lightgreen;
-  box-shadow: 5px 10px 10px 0px rgba(0, 0, 0, 0.638);
+  box-shadow: 5px 10px 10px 0 rgba(0, 0, 0, 0.638);
 }
 
-/* .................... */
+/* =================================
+   PROJECT CAROUSEL - IMAGE ROW
+================================= */
 
-/* Workpage - Projects */
+#pr-img,
+#prj-description,
+#links {
+  width: 85%;
+  box-sizing: border-box;
+  margin: 20px 0;
+}
+
+/* Image and navigation layout */
 
 #pr-img {
   display: flex;
+  flex-direction: row;
   align-items: center;
   justify-content: space-around;
-  flex-direction: row;
 }
 
-#img-wrapper {
-  width: 50%;
+/* Previous and next containers */
+
+#prev-container,
+#next-container {
+  flex-shrink: 0;
+
+  width: clamp(65px, 10vw, 140px);
+
   display: flex;
   justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  background-color: rgba(0, 0, 0, 0.418);
+
+  padding: clamp(10px, 1.5vw, 20px);
+  margin: 15px;
+
+  border: none;
+  border-radius: 40px;
+
+  transition:
+    background-color 0.2s ease-in-out,
+    scale 0.2s ease-in-out;
 }
 
-#img-wrapper img {
-  width: 100%;
-  max-width: 500px;
-  height: auto;
+#prev-container:hover,
+#next-container:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  scale: 1.1;
 }
+
+#prev-container h1,
+#next-container h1 {
+  margin: 15px;
+
+  font-size: clamp(1rem, 2vw, 1.875rem);
+
+  color: rgba(255, 127, 80, 0.937);
+  letter-spacing: clamp(1px, 0.3vw, 5px);
+}
+
+/* Navigation buttons */
 
 #prev-btn,
 #next-btn {
   color: black;
+
   padding: 10px;
+
   width: clamp(40px, 4vw, 70px);
   height: clamp(40px, 4vw, 70px);
+
   border: none;
   border-radius: 50%;
-  font-size: larger;
+
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
   font-family: sans-serif;
+
   background-color: rgba(144, 238, 144, 0.385);
+
   transition:
     background-color 0.2s ease-in-out,
     scale 0.2s ease-in-out;
@@ -204,80 +286,132 @@ a {
   scale: 1.2;
 }
 
-#prev-container,
-#next-container {
-  width: 15vw;
+/* Project image */
+
+#img-wrapper {
+  flex: 1;
+  min-width: 0;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  flex-direction: column;
-  background-color: rgba(0, 0, 0, 0.418);
-  padding: 20px;
-  margin: 15px;
-  border: none;
-  border-radius: 40px;
-  /* backdrop-filter: blur(10px); */
-  transition:
-    background-color 0.2s ease-in-out,
-    scale 0.2s ease-in-out;
+
+  overflow: hidden;
+  border-radius: 20px;
 }
 
-#prev-container:hover,
-#next-container:hover {
-  background-color: rgba(0, 0, 0, 0.7);
-  scale: 1.1;
+#img-wrapper img {
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+
+  border-radius: 20px;
+  transition: opacity 0.3s ease-in-out;
 }
-#prev-container > h1,
-#next-container > h1 {
-  margin: 15px;
-  font-size: 3vw;
-  color: rgba(255, 127, 80, 0.937);
-  letter-spacing: 5px;
-}
+
+/* =================================
+   PROJECT DESCRIPTION
+================================= */
 
 #prj-description {
-  width: 80%;
-  margin: 15px;
   border: solid 5px rgba(255, 127, 80, 0.573);
-  padding: 20px;
+
+  padding: clamp(15px, 2vw, 25px);
   border-radius: 20px;
+
   font-weight: 100;
 }
-#prj-description > p {
-  font-family: monospace;
 
-  text-align: left;
-  padding-left: 20px;
-  padding-top: 10px;
+#project-title {
+  margin-bottom: 10px;
+
+  font-size: clamp(1.4rem, 3vw, 2.8rem);
+
+  color: skyblue;
+  text-align: center;
 }
 
+#prj-description > p {
+  font-family: monospace;
+  text-align: left;
+
+  padding: 10px 0;
+  line-height: 1.6;
+
+  overflow-wrap: anywhere;
+}
+
+#tech-list {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: clamp(8px, 1vw, 12px);
+  margin-top: 12px;
+}
+
+#tech-list span {
+  background-color: rgba(144, 238, 144, 0.25);
+
+  border: 1px solid lightgreen;
+  border-radius: 20px;
+
+  padding: clamp(6px, 0.8vw, 10px) clamp(10px, 1.2vw, 15px);
+
+  font-family: monospace;
+  font-size: clamp(0.75rem, 1.1vw, 1rem);
+}
+
+#project-counter {
+  font-family: monospace;
+
+  font-size: clamp(0.8rem, 1.2vw, 1.1rem);
+
+  text-align: right;
+  color: lightgreen;
+
+  margin-top: 15px;
+}
+
+/* =================================
+   PROJECT LINKS
+================================= */
+
 #links {
-  width: 80%;
   border: solid 5px rgba(173, 216, 230, 0.536);
-  margin: 0px 10px 20px 10px;
-  padding: 20px;
+
+  padding: clamp(15px, 2vw, 25px);
   border-radius: 20px;
 }
 
-#links h2 {
-  font-family: "Baumans", system-ui;
+#project-links {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: clamp(15px, 2vw, 25px);
+  padding: 15px 20px;
 }
 
-.contact-page-path {
-  text-align: center;
+#project-links a {
+  color: skyblue;
+  text-decoration: underline;
 
   font-family: monospace;
-  font-size: clamp(16px, 1.5vw, 32px);
-  color: black;
-
-  padding: max(1.5vw, 10px);
+  font-size: clamp(0.85rem, 1.4vw, 1.25rem);
 }
+
+/* =================================
+   CONTACT PAGE NAVIGATION
+================================= */
 
 .contact-page-link {
   background-color: rgba(144, 238, 144, 0.507);
-  border-radius: 10px;
 
+  border-radius: 10px;
   width: 60%;
+
   transition:
     scale 0.14s ease-in-out,
     background-color 0.14s ease-in-out;
@@ -285,27 +419,160 @@ a {
 
 .contact-page-link:hover {
   scale: 1.04;
-  border-radius: 10px;
   background-color: rgba(144, 238, 144, 0.8);
+}
+
+.contact-page-path {
+  text-align: center;
+
+  font-family: monospace;
+  font-size: clamp(0.85rem, 1.5vw, 2rem);
+
+  color: black;
+  padding: max(1.5vw, 10px);
 }
 
 .contact-page-link:hover .contact-page-path {
   color: black;
 }
 
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
 @media (max-width: 800px) {
+  /* Image row arrangement */
+
   #pr-img {
     display: flex;
     flex-direction: column;
+    align-items: center;
   }
 
+  /* Previous button above image */
+
+  #prev-container {
+    order: 1;
+
+    flex-direction: row;
+    width: 80%;
+  }
+
+  /* Image in the middle */
+
   #img-wrapper {
+    order: 2;
     width: 90%;
+    flex: none;
+  }
+
+  /* Next button below image */
+
+  #next-container {
+    order: 3;
+
+    flex-direction: row;
+    width: 80%;
   }
 
   #prev-container,
   #next-container {
-    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* Smaller spacing for mobile */
+
+  #prj-description,
+  #links {
+    padding: 15px;
+  }
+
+  .init-buttons {
+    width: 50%;
+    border-radius: 12px;
+  }
+
+  .contact-page-link {
     width: 80%;
+  }
+}
+
+/* =================================
+   EXTRA SMALL SCREEN HEADING
+================================= */
+
+@media (max-width: 300px) {
+  .main > #heading > h1 {
+    font-size: 9vw;
+  }
+}
+
+/* =================================
+   PROJECT TRANSITIONS
+================================= */
+
+/* Image slide animation */
+
+#img-wrapper.slide-next {
+  animation: imageFromRight 0.45s ease-out both;
+}
+
+#img-wrapper.slide-prev {
+  animation: imageFromLeft 0.45s ease-out both;
+}
+
+@keyframes imageFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes imageFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Text fade animation */
+
+#prj-description.fade-in,
+#links.fade-in {
+  animation: textFade 0.45s ease-in-out both;
+}
+
+@keyframes textFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #img-wrapper.slide-next,
+  #img-wrapper.slide-prev,
+  #prj-description.fade-in,
+  #links.fade-in,
+  #heading > h1:nth-child(2) {
+    animation: none;
   }
 }

@@ -3,59 +3,75 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="workPage.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Baumans&display=swap"
       rel="stylesheet"
     />
-    <title>WorkPage</title>
+
+    <link rel="stylesheet" href="workPage.css" />
+    <title>Work Page</title>
   </head>
+
   <body>
     <main class="main">
-      <!-- project image -->
+      <!-- Row 1: Project image and navigation -->
       <div id="pr-img">
         <div id="prev-container">
           <h1>Prev.</h1>
-          <button type="button" id="prev-btn"><</button>
+          <button type="button" id="prev-btn">&#10094;</button>
         </div>
 
         <div id="img-wrapper">
-          <img src="../Assets/workPage/pr-1.png" alt="" />
+          <img
+            id="project-image"
+            src="../Assets/workPage/pr-2.png"
+            alt="Project preview"
+          />
         </div>
 
         <div id="next-container">
           <h1>Next</h1>
-          <button type="button" id="next-btn">></button>
+          <button type="button" id="next-btn">&#10095;</button>
         </div>
       </div>
 
-      <!-- description -->
+      <!-- Row 2: Project description -->
       <div id="prj-description">
-        <h1>Description :</h1>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati
-          esse natus doloremque blanditiis, et aperiam veniam, quis possimus cum
-          laudantium eveniet cupiditate laboriosam alias? Vel, fugiat mollitia.
-          Animi adipisci dicta tempora omnis eius, aliquid veritatis accusantium
-          molestiae quidem aspernatur. Deleniti quam placeat reiciendis
-          voluptatibus, aut exercitationem magnam dolorum error enim harum
-          mollitia facilis eos vitae perferendis eius
+        <h1 id="project-title">Financial Fraud Detection</h1>
+
+        <p id="project-description">
+          An explainable financial fraud detection system using Graph Neural
+          Networks to analyse transaction relationships and identify suspicious
+          activities.
         </p>
+
+        <br />
+
+        <h2>Technologies:</h2>
+
+        <div id="tech-list"></div>
+
+        <br />
+
+        <p id="project-counter">01 / 04</p>
       </div>
 
-      <!-- links -->
+      <!-- Row 3: Project links -->
       <div id="links">
-        <h2>Links :</h2>
-        <ul>
-          <li><p>github :</p></li>
-        </ul>
+        <h2>Links:</h2>
+
+        <ul id="project-links"></ul>
       </div>
 
+      <!-- Contact navigation -->
       <a class="contact-page-link" href="../ContactPage/contactPage.html">
         <div class="contact-page-path">Go to Contact Page</div>
       </a>
     </main>
+
+    <script src="workPage.js" defer></script>
   </body>
 </html>
