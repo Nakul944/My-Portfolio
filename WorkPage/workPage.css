@@ -84,31 +84,27 @@ a {
 #heading {
   width: 100%;
   min-height: clamp(100px, 20vw, 250px);
-
   position: relative;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
 }
 
-/* Water effect heading */
-
+/* Keep both heading layers in the same responsive grid cell.
+   This avoids absolute-position offsets when the viewport is very narrow. */
 .main > #heading > h1 {
+  grid-area: 1 / 1;
+  max-width: 100%;
+  width: max-content;
+
   font-family: sans-serif;
-
-  font-size: clamp(2rem, 10.5vw, 10rem);
-
+  font-size: clamp(1.35rem, 10.5vw, 10rem);
+  line-height: 1;
   white-space: nowrap;
-
-  position: absolute;
-  left: 50%;
-  top: 50%;
-
-  transform: translate(-50%, -20%);
+  text-align: center;
 
   margin: 0;
-  line-height: 1;
 }
 
 #heading > h1:nth-child(1) {
@@ -498,15 +494,6 @@ a {
   }
 }
 
-/* =================================
-   EXTRA SMALL SCREEN HEADING
-================================= */
-
-@media (max-width: 300px) {
-  .main > #heading > h1 {
-    font-size: 9vw;
-  }
-}
 
 /* =================================
    PROJECT TRANSITIONS
