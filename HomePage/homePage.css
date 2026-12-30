@@ -5,7 +5,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Delius&display=swap");
 
 h1 {
-  font-size: clamp(16px, 3.5vw, 50px);
+  font-size: clamp(24px, 3.5vw, 50px);
   /* font-size: max(5vw, 32px); */
 }
 
@@ -53,9 +53,7 @@ body {
   } */
   100% {
     opacity: 1;
-    transform: scale(0.9, 0.9);
-    /* width: 90%;
-    height: 90%; */
+    transform: scale(1, 1);
   }
 }
 
@@ -96,8 +94,8 @@ body {
 .leftUp > p {
   margin: 0px;
   padding-left: 20px;
-  font-size: max(1.3vw, 9px);
-  font-family: "DM Sans";
+  font-size: max(1.5vw, 12px);
+  font-family: monospace;
 }
 
 .my_image_container {
@@ -109,8 +107,8 @@ body {
 }
 
 #my-img {
-  width: clamp(32px, 5.5vw, 64px);
-  height: clamp(32px, 5.5vw, 64px);
+  width: clamp(38px, 5.5vw, 64px);
+  height: clamp(38px, 5.5vw, 64px);
   border-radius: 50%;
   box-shadow: 0px 4px 10px black;
   border: 2px solid #444;
@@ -142,7 +140,7 @@ body {
 .testimony {
   font-family: monospace;
   text-align: center;
-  font-size: max(1.5vw, 9px);
+  font-size: max(1.5vw, 10px);
   margin: 0px;
 }
 
@@ -152,7 +150,7 @@ body {
   margin-top: 10px;
   margin-right: 11%;
   font-family: monospace;
-  font-size: max(1.5vw, 9px);
+  font-size: max(1.5vw, 10px);
 }
 
 .next-container {
@@ -263,21 +261,19 @@ a:has(> .home) {
 }
 
 .t-col2 > p {
-  font-size: max(1.3vw, 9px);
+  font-size: max(1.3vw, 10px);
   overflow-wrap: break-word;
   margin: 0px;
   padding-left: 10px;
-  font-family: Delius;
+  font-family: monospace;
 }
 
 .home {
-  font-size: max(1.5vw, 10px);
+  font-size: max(1.5vw, 12px);
   width: 95%;
   padding: 5px;
   /* margin-left: 10px; */
-  font-family:
-    system-ui,
-    -apple-system;
+  font-family: monospace;
   text-align: center;
   transition:
     font-size 0.15s ease-in-out,

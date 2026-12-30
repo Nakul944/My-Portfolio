@@ -57,11 +57,11 @@ h1 {
 p {
   margin: 0px;
   font-size: clamp(12px, 1.5vw, 24px);
-  font-family: cursive;
+  font-family: DM Sans;
 }
 
 span {
-  font-family: cursive;
+  font-family: DM Sans;
   padding: 5px;
   background-color: rgba(0, 0, 0, 0.537);
   border-radius: 10px;
@@ -88,7 +88,6 @@ a:hover {
 .introduction {
   padding: 5px;
   margin: 0px;
-  /* margin-left: 15vw; */
   font-size: max(0.9vw, 10px);
 }
 
@@ -165,7 +164,7 @@ li {
   color: rgb(255 255 255 / 0);
   margin: 0px;
   font-size: clamp(12px, 1.2vw, 18px);
-  font-family: cursive;
+  font-family: DM Sans;
 }
 
 #fav-sport {
@@ -383,6 +382,12 @@ li {
     opacity: 0.1;
     min-height: 20dvh;
     color: rgb(255 255 255 / 0);
+    padding: 10px;
+  }
+
+  .sections:hover,
+  #about-me:hover {
+    scale: 1.02;
   }
 }
 

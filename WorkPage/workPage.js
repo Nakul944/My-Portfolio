@@ -4,6 +4,28 @@
 
 const projects = [
   {
+    title: "Intelligent Gmail Junk Filter",
+
+    image: "../Assets/workPage/pr-5.png",
+
+    description:
+      "An automated email classification system using Python and rule-based detection to identify junk, suspicious, and legitimate emails. Integrated with Gmail and n8n to automatically categorize incoming emails and organize the inbox using custom labels.",
+
+    technologies: [
+      "Python",
+      "FastAPI",
+      "n8n",
+      "Gmail API",
+      "JSON",
+      "Pytest",
+      "Cloudflare Tunnel",
+    ],
+
+    github: "https://github.com/Nakul944/gmail_junk_filter.git",
+
+    demo: "",
+  },
+  {
     title: "Financial Fraud Detection",
 
     image: "../Assets/workPage/pr-2.png",
